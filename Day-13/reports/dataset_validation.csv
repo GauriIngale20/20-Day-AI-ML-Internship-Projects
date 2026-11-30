@@ -1,0 +1,9 @@
+split,image,label,image_exists,label_exists,status
+train,000000000009.jpg,000000000009.txt,True,True,OK
+train,000000000025.jpg,000000000025.txt,True,True,OK
+train,000000000030.jpg,000000000030.txt,True,True,OK
+train,000000000034.jpg,000000000034.txt,True,True,OK
+val,000000000036.jpg,000000000036.txt,True,True,OK
+val,000000000042.jpg,000000000042.txt,True,True,OK
+val,000000000049.jpg,000000000049.txt,True,True,OK
+val,000000000061.jpg,000000000061.txt,True,True,OK
