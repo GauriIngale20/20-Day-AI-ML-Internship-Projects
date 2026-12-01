@@ -1,0 +1,10 @@
+{
+    "experiment_name": "day14_yolov8n_finetune",
+    "date": "2026-11-30 19:56:40",
+    "model": "C:\\Users\\ASUS\\OneDrive\\Desktop\\20-Day-AI-ML-Internship\\Day-12\\models\\yolov8n.pt",
+    "dataset": "C:\\Users\\ASUS\\OneDrive\\Desktop\\20-Day-AI-ML-Internship\\Day-14\\config\\coco8_resolved.yaml",
+    "epochs": 3,
+    "image_size": 640,
+    "batch_size": 2,
+    "device": "cpu"
+}

@@ -1,0 +1,23 @@
+# Day-14 YOLO Fine-Tuning Configuration
+
+model: ../Day-12/models/yolov8n.pt
+
+data: ../Day-11/data/coco8/coco8.yaml
+
+# Training settings
+epochs: 3
+imgsz: 640
+batch: 2
+device: cpu
+workers: 0
+
+# Experiment settings
+project: runs
+name: day14_yolov8n_finetune
+exist_ok: true
+
+# Save settings
+pretrained: true
+save: true
+plots: true
+verbose: true
