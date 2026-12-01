@@ -1,0 +1,16 @@
+model: "../Day-14/runs/day14_yolov8n_finetune/weights/best.pt"
+data: "../Day-14/config/coco8_resolved.yaml"
+
+image_size: 640
+batch_size: 2
+device: "cpu"
+
+iou_threshold: 0.50
+confidence_thresholds:
+  - 0.10
+  - 0.25
+  - 0.50
+  - 0.75
+
+output_dir: "reports"
+runs_dir: "runs"

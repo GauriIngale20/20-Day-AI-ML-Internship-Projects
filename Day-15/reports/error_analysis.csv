@@ -1,0 +1,4 @@
+image,false_positives,false_negatives,total_errors,annotated_image
+000000000042.jpg,1,0,1,runs\error_examples\000000000042_errors.jpg
+000000000049.jpg,2,3,5,runs\error_examples\000000000049_errors.jpg
+000000000061.jpg,0,3,3,runs\error_examples\000000000061_errors.jpg
