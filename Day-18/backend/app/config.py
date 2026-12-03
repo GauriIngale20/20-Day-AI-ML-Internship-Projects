@@ -10,18 +10,20 @@ load_dotenv(BACKEND_DIR / ".env")
 MODEL_PATH = Path(
     os.getenv(
         "MODEL_PATH",
-        str(BACKEND_DIR / "models" / "best.pt")
+        str(BACKEND_DIR / "models" / "best.onnx")
     )
 )
 
 APP_NAME = "VisionAI - Object Detection Studio"
 APP_VERSION = "1.0.0"
 
-MAX_FILE_SIZE = 10 * 1024 * 1024  # 10 MB
+MAX_FILE_SIZE = 10 * 1024 * 1024
 
 ALLOWED_EXTENSIONS = {".jpg", ".jpeg", ".png", ".webp"}
 
-CONFIDENCE_THRESHOLD = float(os.getenv("CONFIDENCE_THRESHOLD", "0.25"))
+CONFIDENCE_THRESHOLD = float(
+    os.getenv("CONFIDENCE_THRESHOLD", "0.25")
+)
 
 FRONTEND_ORIGINS = [
     origin.strip()
