@@ -132,7 +132,7 @@ Inference Runtime: ONNX Runtime
 Deployment Model: `best.onnx`
 
 Frontend URL:
-https://visionai-object-detection-studio-lqx0ovw6r-intern-projects4.vercel.app/
+https://visionai-object-detection-studio.vercel.app/
 
 Backend API:
 https://visionai-77c9.onrender.com

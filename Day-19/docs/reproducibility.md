@@ -137,7 +137,7 @@ The deployment uses a 320 × 320 input size and a confidence threshold of 0.25.
 
 Frontend:
 
-https://visionai-object-detection-studio-lqx0ovw6r-intern-projects4.vercel.app/
+https://visionai-object-detection-studio.vercel.app/
 
 Backend:
 
