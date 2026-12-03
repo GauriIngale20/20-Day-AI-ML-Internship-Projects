@@ -1,0 +1,9 @@
+fastapi
+uvicorn[standard]
+python-multipart
+ultralytics
+Pillow
+numpy
+python-dotenv
+pytest
+httpx
